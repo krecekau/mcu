@@ -1,0 +1,558 @@
+{
+  "phase": 6,
+  "titles": {
+    "avengers-doomsday": {
+      "titleSlug": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "phase": 6,
+      "type": "Film",
+      "releaseDate": "18 Des 2026 (16 Des di Indonesia)",
+      "statusRiset": "lengkap",
+      "summary": "Puncak Phase 6 ini memadatkan ratusan callback dari era Fox X-Men, Infinity Saga, Loki, hingga komik Secret Wars (2015) karya Jonathan Hickman.",
+      "sources": [
+        {
+          "name": "ScreenCrush (YouTube Breakdown)",
+          "url": "https://www.youtube.com/watch?v=mksIzpS1aHI"
+        },
+        {
+          "name": "New Rockstars (YouTube Breakdown)",
+          "url": "https://www.youtube.com/watch?v=vXFfFQrjWRY"
+        },
+        {
+          "name": "The Sacred Timeline — Battleworld Guide",
+          "url": "https://thesacredtimeline.com/guides/battleworld-explained-avengers-doomsday"
+        },
+        {
+          "name": "The Sacred Timeline — Missing Characters",
+          "url": "https://thesacredtimeline.com/guides/avengers-doomsday-missing-characters"
+        }
+      ],
+      "items": [
+        {
+          "id": "avengers-doomsday-01",
+          "titleSlug": "avengers-doomsday",
+          "kategori": "Detail Visual & Latar",
+          "judulTemuan": "Helm Kang yang Terbelah di Kastil Doom",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Saat Reed Richards mengunjungi Latveria dan Doom menyatakan tidak semua orang pantas hidup, kamera menyorot helm Kang yang retak terbelah sebagai trofi—sinyal visual bahwa Council of Kangs sudah disingkirkan di luar layar.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "ant-man-and-the-wasp-quantumania"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "ScreenCrush (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=mksIzpS1aHI"
+            },
+            {
+              "name": "New Rockstars (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=vXFfFQrjWRY"
+            }
+          ],
+          "tags": [
+            "detail",
+            "visual",
+            "latar"
+          ]
+        },
+        {
+          "id": "avengers-doomsday-02",
+          "titleSlug": "avengers-doomsday",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Persona 'Malice' Sue Storm & Tribal Red Hulks",
+          "lokasiAdegan": "Mid & Post-Credit",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "Di Battleworld, Sue Storm tampil mengenakan gaun hitam yang merujuk persona gelap Malice di komik Fantastic Four, sementara adegan post-credit khusus Infinity Vision menampilkan pasukan Red Hulks menunggang dinosaurus merah (merujuk domain Greenland dan Devil Dinosaur di Secret Wars 2015).",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [
+            "the-fantastic-four-first-steps"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "ScreenCrush (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=mksIzpS1aHI"
+            },
+            {
+              "name": "New Rockstars (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=vXFfFQrjWRY"
+            }
+          ],
+          "tags": [
+            "referensi",
+            "komik"
+          ]
+        },
+        {
+          "id": "avengers-doomsday-03",
+          "titleSlug": "avengers-doomsday",
+          "kategori": "Callback & Foreshadowing",
+          "judulTemuan": "Kapsul Stark Solutions Earth-1438 & 'Back in Black'",
+          "lokasiAdegan": "Mid & Post-Credit",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "Adegan pembuka dan penutup membentuk bingkai melingkar: kapsul kriogenik dari Earth-1438 mendarat di Battleworld diiringi lagu 'Back in Black'—callback langsung ke adegan pembuka Iron Man (2008) sekaligus posisi pengganti 'Life Raft' dari komik Secret Wars 2015.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "iron-man"
+          ],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "ScreenCrush (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=mksIzpS1aHI"
+            },
+            {
+              "name": "New Rockstars (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=vXFfFQrjWRY"
+            }
+          ],
+          "tags": [
+            "callback",
+            "foreshadowing"
+          ]
+        },
+        {
+          "id": "avengers-doomsday-04",
+          "titleSlug": "avengers-doomsday",
+          "kategori": "Isyarat Audio & Dialog",
+          "judulTemuan": "Ucapan Doom: 'Mengubur Ribuan Stark' & Reaksi Thor",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Momen saat Thor melepas topeng Doom dan membisikkan 'Stark' sebelum ditembak—dipadukan klaim Doom bahwa ia sudah mengubur ribuan Stark—memicu teori besar bahwa keduanya memiliki keterkaitan multiverse yang akan dijawab di Avengers: Secret Wars (2027).",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "avengers-secret-wars"
+          ],
+          "statusVerifikasi": "Interpretasi / Teori Breakdown",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "ScreenCrush (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=mksIzpS1aHI"
+            },
+            {
+              "name": "New Rockstars (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=vXFfFQrjWRY"
+            }
+          ],
+          "tags": [
+            "dialog",
+            "audio"
+          ]
+        },
+        {
+          "id": "avengers-doomsday-05",
+          "titleSlug": "avengers-doomsday",
+          "kategori": "Cameo & Tribut",
+          "judulTemuan": "Dedikasi Akhir untuk Sir Patrick Stewart",
+          "lokasiAdegan": "Mid & Post-Credit",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "Bagian mid-credit mendedikasikan film ini untuk Sir Patrick Stewart (wafat Oktober 2026) sebagai penampilan resmi terakhirnya memerankan Charles Xavier / Professor X.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "ScreenCrush (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=mksIzpS1aHI"
+            },
+            {
+              "name": "New Rockstars (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=vXFfFQrjWRY"
+            }
+          ],
+          "tags": [
+            "cameo",
+            "tribut"
+          ]
+        }
+      ]
+    },
+    "spider-man-brand-new-day": {
+      "titleSlug": "spider-man-brand-new-day",
+      "title": "Spider-Man: Brand New Day",
+      "phase": 6,
+      "type": "Film",
+      "releaseDate": "31 Juli 2026 (29 Jul di Indonesia)",
+      "statusRiset": "lengkap",
+      "summary": "Film solo keempat Spider-Man Tom Holland ini penuh rekonstruksi sampul komik klasik Amazing Spider-Man, tribut ke era Sam Raimi, serta petunjuk halus menuju Nova dan mutan MCU.",
+      "sources": [
+        {
+          "name": "GamesRadar — Brand New Day Easter Eggs",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/"
+        },
+        {
+          "name": "Heavy Spoilers (YouTube Breakdown)",
+          "url": "https://www.youtube.com/watch?v=qNZQ0ZcMKbI"
+        },
+        {
+          "name": "Spider-Man Blog — Hidden References",
+          "url": "https://boutique-spiderman.fr/en/blogs/spiderman-blog/spider-man-brand-new-day-easter-eggs-hidden-references"
+        }
+      ],
+      "items": [
+        {
+          "id": "spider-man-brand-new-day-01",
+          "titleSlug": "spider-man-brand-new-day",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Empat Rekonstruksi Sampul Komik Ikonik di Montase Awal",
+          "lokasiAdegan": "Opening",
+          "babak": "Opening",
+          "deskripsi": "Montase pembuka meniru empat sampul komik legendaris sekaligus: Amazing Fantasy #15 (1962), Amazing Spider-Man #134 (1974, debut Tarantula), Amazing Spider-Man #345 (adegan Boomerang), dan Amazing Spider-Man #221 (kemunculan Ramrod).",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "GamesRadar — Brand New Day Easter Eggs",
+              "url": "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/"
+            },
+            {
+              "name": "Heavy Spoilers (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=qNZQ0ZcMKbI"
+            }
+          ],
+          "tags": [
+            "referensi",
+            "komik"
+          ]
+        },
+        {
+          "id": "spider-man-brand-new-day-02",
+          "titleSlug": "spider-man-brand-new-day",
+          "kategori": "Callback & Foreshadowing",
+          "judulTemuan": "Gen's Pizza & Sebutan 'Peter 2'",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Logo bulat merah-putih Gen's Pizza meniru Joe's Pizza dari Spider-Man 2 (2004). Saat mencoba jaring organiknya, Peter menyebut 'Peter 2'—membuktikan ia tetap mengingat varian Tobey Maguire dari No Way Home meski dunia melupakannya.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "spider-man-no-way-home"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "GamesRadar — Brand New Day Easter Eggs",
+              "url": "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/"
+            },
+            {
+              "name": "Heavy Spoilers (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=qNZQ0ZcMKbI"
+            }
+          ],
+          "tags": [
+            "callback",
+            "foreshadowing"
+          ]
+        },
+        {
+          "id": "spider-man-brand-new-day-03",
+          "titleSlug": "spider-man-brand-new-day",
+          "kategori": "Isyarat Audio & Dialog",
+          "judulTemuan": "Bruce Banner di ESU & Kalimat 'Not Again'",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Bruce Banner mengajar di Empire State University (kampus klasik Peter sejak Amazing Spider-Man #31). Setelah bebas dari kendali pikiran Jean Grey, ia mengeluh 'not again'—callback menyakitkan ke manipulasi Wanda Maximoff di Avengers: Age of Ultron (2015).",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [
+            "avengers-age-of-ultron"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "GamesRadar — Brand New Day Easter Eggs",
+              "url": "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/"
+            },
+            {
+              "name": "Heavy Spoilers (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=qNZQ0ZcMKbI"
+            }
+          ],
+          "tags": [
+            "dialog",
+            "audio"
+          ]
+        },
+        {
+          "id": "spider-man-brand-new-day-04",
+          "titleSlug": "spider-man-brand-new-day",
+          "kategori": "Detail Visual & Latar",
+          "judulTemuan": "Gelas Kopi No Way Home, BERO & Poster Saint Ryder",
+          "lokasiAdegan": "Babak 3",
+          "babak": "Babak 3",
+          "deskripsi": "Di meja Peter masih tersimpan gelas kopi dari kafe MJ di akhir No Way Home. Di bodega terlihat botol minuman non-alkohol BERO (merek milik Tom Holland). Sementara poster jalanan bertuliskan 'Saint Ryder' ditafsirkan sebagai isyarat Richard Rider (Nova).",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "spider-man-no-way-home"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "GamesRadar — Brand New Day Easter Eggs",
+              "url": "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/"
+            },
+            {
+              "name": "Heavy Spoilers (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=qNZQ0ZcMKbI"
+            }
+          ],
+          "tags": [
+            "detail",
+            "visual",
+            "latar"
+          ]
+        },
+        {
+          "id": "spider-man-brand-new-day-05",
+          "titleSlug": "spider-man-brand-new-day",
+          "kategori": "Detail Visual & Latar",
+          "judulTemuan": "Papan Investigasi Ned: 'Could He Be British?' & Poster Naruto",
+          "lokasiAdegan": "Babak 2",
+          "babak": "Babak 2",
+          "deskripsi": "Di kamar Ned terlihat poster Naruto (proyek sutradara Destin Daniel Cretton berikutnya) serta tempelan catatan 'Could he be British?' yang menggoda kewarganegaraan asli Tom Holland. Terselip pula lokasi klasik komik Bellevue Hospital.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "GamesRadar — Brand New Day Easter Eggs",
+              "url": "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/"
+            },
+            {
+              "name": "Heavy Spoilers (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=qNZQ0ZcMKbI"
+            }
+          ],
+          "tags": [
+            "detail",
+            "visual",
+            "latar"
+          ]
+        },
+        {
+          "id": "spider-man-brand-new-day-06",
+          "titleSlug": "spider-man-brand-new-day",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Penggabungan Bill Metzger & Damage Control",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Film menggabungkan karakter aktivis anti-mutan komik William 'Bill' Metzger ke dalam struktur Department of Damage Control—menghubungkan langsung konflik Peter dengan dunia mutan.",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "GamesRadar — Brand New Day Easter Eggs",
+              "url": "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/"
+            },
+            {
+              "name": "Heavy Spoilers (YouTube Breakdown)",
+              "url": "https://www.youtube.com/watch?v=qNZQ0ZcMKbI"
+            }
+          ],
+          "tags": [
+            "referensi",
+            "komik"
+          ]
+        }
+      ]
+    },
+    "the-fantastic-four-first-steps": {
+      "titleSlug": "the-fantastic-four-first-steps",
+      "title": "The Fantastic Four: First Steps",
+      "phase": 6,
+      "type": "Film",
+      "releaseDate": "25 Juli 2025",
+      "statusRiset": "lengkap",
+      "summary": "Berlatar retro-futuristik Earth-828, film ini dipenuhi penghormatan paling kaya untuk Stan Lee dan Jack Kirby sepanjang sejarah MCU, deretan nama penjahat klasik, serta cameo pemeran Fantastic Four 1994.",
+      "sources": [
+        {
+          "name": "IGN — Every Marvel Easter Egg We Caught",
+          "url": "https://www.ign.com/articles/the-fantastic-four-first-steps-every-marvel-easter-egg-we-caught"
+        }
+      ],
+      "items": [
+        {
+          "id": "the-fantastic-four-first-steps-01",
+          "titleSlug": "the-fantastic-four-first-steps",
+          "kategori": "Angka, Kode & Plat Nomor",
+          "judulTemuan": "Kode Semesta Earth-828 & Penghormatan Jack Kirby",
+          "lokasiAdegan": "Mid & Post-Credit",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "Angka 828 merujuk tanggal lahir sang legenda komik Jack Kirby (28 Agustus 1917). Di penutup film terpampang kutipan Kirby lengkap dengan tanggal 8/28/17–2/6/94.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "IGN — Every Marvel Easter Egg We Caught",
+              "url": "https://www.ign.com/articles/the-fantastic-four-first-steps-every-marvel-easter-egg-we-caught"
+            }
+          ],
+          "tags": [
+            "angka",
+            "kode",
+            "plat"
+          ]
+        },
+        {
+          "id": "the-fantastic-four-first-steps-02",
+          "titleSlug": "the-fantastic-four-first-steps",
+          "kategori": "Detail Visual & Latar",
+          "judulTemuan": "Kapal 'Excelsior', Stanley's, King's & Westview Appliances",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Roket asal kekuatan FF bernama Excelsior (slogan Stan Lee). Di Yancy Street terdapat toko 'Stanley's' (Stanley Lieber) dan 'King's' (julukan 'King Kirby'). Di Times Square terpampang toko Westview Appliances Television—nod langsung ke serial WandaVision garapan sutradara Matt Shakman.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "wandavision"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "IGN — Every Marvel Easter Egg We Caught",
+              "url": "https://www.ign.com/articles/the-fantastic-four-first-steps-every-marvel-easter-egg-we-caught"
+            }
+          ],
+          "tags": [
+            "detail",
+            "visual",
+            "latar"
+          ]
+        },
+        {
+          "id": "the-fantastic-four-first-steps-03",
+          "titleSlug": "the-fantastic-four-first-steps",
+          "kategori": "Cameo & Tribut",
+          "judulTemuan": "Timely Employee #1 & #2 + Tales of Suspense #27",
+          "lokasiAdegan": "Mid & Post-Credit",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "Saat Silver Surfer melesat di Times Square, ia melewati kantor dua seniman komik yang dikreditkan sebagai Timely Employee #1 dan #2 (merujuk Timely Publications, nama awal Marvel) dengan sketsa halaman 'Ogg Lives Again!' dari Tales of Suspense #27 (1961).",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "IGN — Every Marvel Easter Egg We Caught",
+              "url": "https://www.ign.com/articles/the-fantastic-four-first-steps-every-marvel-easter-egg-we-caught"
+            }
+          ],
+          "tags": [
+            "cameo",
+            "tribut"
+          ]
+        },
+        {
+          "id": "the-fantastic-four-first-steps-04",
+          "titleSlug": "the-fantastic-four-first-steps",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Deretan Penjahat Klasik Era Lee-Kirby",
+          "lokasiAdegan": "Mid & Post-Credit",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "Film menyelipkan referensi ke Giganto (Fantastic Four #1), Red Ghost & Super Apes/Peotr (#13), Mad Thinker (#15), Puppet Master (#8), Diablo (#30), Wizard (Strange Tales #102), dan Dragon Man (#35 di kredit kartun).",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "IGN — Every Marvel Easter Egg We Caught",
+              "url": "https://www.ign.com/articles/the-fantastic-four-first-steps-every-marvel-easter-egg-we-caught"
+            }
+          ],
+          "tags": [
+            "referensi",
+            "komik"
+          ]
+        },
+        {
+          "id": "the-fantastic-four-first-steps-05",
+          "titleSlug": "the-fantastic-four-first-steps",
+          "kategori": "Cameo & Tribut",
+          "judulTemuan": "Cameo Pemeran Fantastic Four 1994 (Roger Corman)",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Empat pemeran utama film FF 1994 yang tak pernah tayang bioskop tampil sebagai kameo: Alex Hyde-White (pembaca berita ABC), Rebecca Staab (Channel 9), Jay Underwood, dan Michael Bailey Smith (pekerja pembangkit listrik).",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "IGN — Every Marvel Easter Egg We Caught",
+              "url": "https://www.ign.com/articles/the-fantastic-four-first-steps-every-marvel-easter-egg-we-caught"
+            }
+          ],
+          "tags": [
+            "cameo",
+            "tribut"
+          ]
+        },
+        {
+          "id": "the-fantastic-four-first-steps-06",
+          "titleSlug": "the-fantastic-four-first-steps",
+          "kategori": "Isyarat Audio & Dialog",
+          "judulTemuan": "Absennya Latveria & Tema Musik 'Doom?' (Alan Silvestri)",
+          "lokasiAdegan": "Mid & Post-Credit",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "Kursi Latveria tampak kosong saat pidato Sue di PBB. Di adegan mid-credit arahan Russo bersaudara, Doom muncul tanpa topeng bersama Franklin diiringi potongan musik tema berjudul 'Doom?' gubahan Alan Silvestri.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "avengers-doomsday"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "IGN — Every Marvel Easter Egg We Caught",
+              "url": "https://www.ign.com/articles/the-fantastic-four-first-steps-every-marvel-easter-egg-we-caught"
+            }
+          ],
+          "tags": [
+            "dialog",
+            "audio"
+          ]
+        }
+      ]
+    }
+  }
+}

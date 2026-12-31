@@ -1,0 +1,300 @@
+{
+  "phase": 4,
+  "titles": {
+    "spider-man-no-way-home": {
+      "titleSlug": "spider-man-no-way-home",
+      "title": "Spider-Man: No Way Home",
+      "phase": 4,
+      "type": "Film",
+      "releaseDate": "17 Desember 2021",
+      "statusRiset": "lengkap",
+      "summary": "Menyatukan tiga generasi layar lebar Spider-Man dengan padatnya referensi nomor alamat komik, callback dialog 17 tahun, dan foreshadowing karakter MCU baru.",
+      "sources": [
+        {
+          "name": "Den of Geek — No Way Home Easter Eggs",
+          "url": "https://www.denofgeek.com/movies/spider-man-no-way-home-easter-eggs-marvel-references/"
+        }
+      ],
+      "items": [
+        {
+          "id": "spider-man-no-way-home-01",
+          "titleSlug": "spider-man-no-way-home",
+          "kategori": "Angka, Kode & Plat Nomor",
+          "judulTemuan": "Plakat Alamat Sanctum Sanctorum: 177A Bleecker Street",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Pintu Sanctum memajang plakat nomor 177A—persis sesuai alamat klasik Doctor Strange di komik Marvel.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "doctor-strange"
+          ],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Den of Geek — No Way Home Easter Eggs",
+              "url": "https://www.denofgeek.com/movies/spider-man-no-way-home-easter-eggs-marvel-references/"
+            }
+          ],
+          "tags": [
+            "angka",
+            "kode",
+            "plat"
+          ]
+        },
+        {
+          "id": "spider-man-no-way-home-02",
+          "titleSlug": "spider-man-no-way-home",
+          "kategori": "Isyarat Audio & Dialog",
+          "judulTemuan": "Callback 17 Tahun: 'Trying to Do Better'",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Saat Otto Octavius melihat Peter 2 telah dewasa dan menanyakan kabarnya, Peter menjawab 'Trying to do better'—mengulang percakapan pertama mereka di Spider-Man 2 (2004).",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "Den of Geek — No Way Home Easter Eggs",
+              "url": "https://www.denofgeek.com/movies/spider-man-no-way-home-easter-eggs-marvel-references/"
+            }
+          ],
+          "tags": [
+            "dialog",
+            "audio"
+          ]
+        },
+        {
+          "id": "spider-man-no-way-home-03",
+          "titleSlug": "spider-man-no-way-home",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Percikan Listrik Bintang Electro & Simbol Iblis (One More Day)",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Saat menyerap teknologi Stark, petir kuning Electro membentuk lima sudut khas topeng komik klasiknya. Poster demonstran bertema iblis di atas wajah Peter merujuk alur komik One More Day.",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Den of Geek — No Way Home Easter Eggs",
+              "url": "https://www.denofgeek.com/movies/spider-man-no-way-home-easter-eggs-marvel-references/"
+            }
+          ],
+          "tags": [
+            "referensi",
+            "komik"
+          ]
+        },
+        {
+          "id": "spider-man-no-way-home-04",
+          "titleSlug": "spider-man-no-way-home",
+          "kategori": "Callback & Foreshadowing",
+          "judulTemuan": "Candaan Ned Leeds (Hobgoblin), Miles Morales & Cloak of Levitation",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Janji Ned tidak akan jadi supervillain merujuk nasibnya sebagai Hobgoblin di komik. Celetukan Electro soal 'Spider-Man berkulit hitam' menggoda Miles Morales, sementara momen Peter memakai jubah Strange menggemakan episode Marvel Zombies What If...?",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "what-if-s1"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Den of Geek — No Way Home Easter Eggs",
+              "url": "https://www.denofgeek.com/movies/spider-man-no-way-home-easter-eggs-marvel-references/"
+            }
+          ],
+          "tags": [
+            "callback",
+            "foreshadowing"
+          ]
+        },
+        {
+          "id": "spider-man-no-way-home-05",
+          "titleSlug": "spider-man-no-way-home",
+          "kategori": "Detail Visual & Latar",
+          "judulTemuan": "DUM-E, Foto Howard Stark & Hank Pym, Stiker 'This Is Fine'",
+          "lokasiAdegan": "Babak 2",
+          "babak": "Babak 2",
+          "deskripsi": "Lengan robot DUM-E muncul kembali di kondominium Happy. Di dinding sekolah Midtown High terpampang foto Howard Stark dan Hank Pym. Laptop Ned menempel stiker meme 'This Is Fine'.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "iron-man"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Den of Geek — No Way Home Easter Eggs",
+              "url": "https://www.denofgeek.com/movies/spider-man-no-way-home-easter-eggs-marvel-references/"
+            }
+          ],
+          "tags": [
+            "detail",
+            "visual",
+            "latar"
+          ]
+        }
+      ]
+    },
+    "wandavision": {
+      "titleSlug": "wandavision",
+      "title": "WandaVision",
+      "phase": 4,
+      "type": "Serial Live-Action",
+      "releaseDate": "15 Jan – 5 Mar 2021",
+      "statusRiset": "lengkap",
+      "summary": "Serial paling padat angka kode, plat nomor, dan referensi nomor edisi komik Avengers di seluruh Phase 4.",
+      "sources": [
+        {
+          "name": "Nerdist — Breaking Down All WandaVision's Easter Eggs",
+          "url": "https://nerdist.com/article/wandavision-easter-eggs-marvel-disney-plus/"
+        },
+        {
+          "name": "With Ashley & Co — Episode 7 Breakdown",
+          "url": "https://www.withashleyandco.com/2021/02/wandavision-episode-7-easter-eggs-breakdown/"
+        }
+      ],
+      "items": [
+        {
+          "id": "wandavision-01",
+          "titleSlug": "wandavision",
+          "kategori": "Angka, Kode & Plat Nomor",
+          "judulTemuan": "Plat Nomor WANDA 122822 & A9X",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Plat nomor bertuliskan 122822 merujuk hari lahir Stan Lee (28 Desember 1922). Plat truk merah berujung A9X merujuk X-Men #9 (crossover pertama mutan dan Avengers).",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Nerdist — Breaking Down All WandaVision's Easter Eggs",
+              "url": "https://nerdist.com/article/wandavision-easter-eggs-marvel-disney-plus/"
+            },
+            {
+              "name": "With Ashley & Co — Episode 7 Breakdown",
+              "url": "https://www.withashleyandco.com/2021/02/wandavision-episode-7-easter-eggs-breakdown/"
+            }
+          ],
+          "tags": [
+            "angka",
+            "kode",
+            "plat"
+          ]
+        },
+        {
+          "id": "wandavision-02",
+          "titleSlug": "wandavision",
+          "kategori": "Angka, Kode & Plat Nomor",
+          "judulTemuan": "Kode Truk SWORD #354, 10.3%, 113/114 & Angka 82",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Nomor #354 merujuk Avengers #354 (Grim Reaper), kadar 10.3% di iklan Nexus merujuk Avengers #103, monitor HYDRA menampilkan 113 & 114, sementara pengulangan angka 82 merujuk tahun 1982 (debut Monica Rambeau & miniseri pertama Vision & Scarlet Witch).",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Nerdist — Breaking Down All WandaVision's Easter Eggs",
+              "url": "https://nerdist.com/article/wandavision-easter-eggs-marvel-disney-plus/"
+            },
+            {
+              "name": "With Ashley & Co — Episode 7 Breakdown",
+              "url": "https://www.withashleyandco.com/2021/02/wandavision-episode-7-easter-eggs-breakdown/"
+            }
+          ],
+          "tags": [
+            "angka",
+            "kode",
+            "plat"
+          ]
+        },
+        {
+          "id": "wandavision-03",
+          "titleSlug": "wandavision",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "'Even an Android Can Cry' (Avengers #58) & White Vision",
+          "lokasiAdegan": "Mid & Post-Credit",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "Adegan tangis Vision meniru panel ikonik Avengers #58. Mid-credit terakhir memperkenalkan White Vision sesuai debutnya di West Coast Avengers #45, sedangkan adegan pengadilan Agatha merujuk The Vision and the Scarlet Witch (1985) #3.",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [
+            "visionquest"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "Nerdist — Breaking Down All WandaVision's Easter Eggs",
+              "url": "https://nerdist.com/article/wandavision-easter-eggs-marvel-disney-plus/"
+            },
+            {
+              "name": "With Ashley & Co — Episode 7 Breakdown",
+              "url": "https://www.withashleyandco.com/2021/02/wandavision-episode-7-easter-eggs-breakdown/"
+            }
+          ],
+          "tags": [
+            "referensi",
+            "komik"
+          ]
+        },
+        {
+          "id": "wandavision-04",
+          "titleSlug": "wandavision",
+          "kategori": "Callback & Foreshadowing",
+          "judulTemuan": "Darkhold & Mobil Menuju Mount Wundagore (Thor #134)",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Buku sihir di ruang bawah tanah Agatha adalah Darkhold, dan mobil Wanda di adegan perpisahan meniru detail kemunculan pertama Mount Wundagore di komik Thor #134.",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [
+            "doctor-strange-in-the-multiverse-of-madness"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "Nerdist — Breaking Down All WandaVision's Easter Eggs",
+              "url": "https://nerdist.com/article/wandavision-easter-eggs-marvel-disney-plus/"
+            },
+            {
+              "name": "With Ashley & Co — Episode 7 Breakdown",
+              "url": "https://www.withashleyandco.com/2021/02/wandavision-episode-7-easter-eggs-breakdown/"
+            }
+          ],
+          "tags": [
+            "callback",
+            "foreshadowing"
+          ]
+        }
+      ]
+    }
+  }
+}

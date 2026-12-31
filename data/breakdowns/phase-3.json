@@ -1,0 +1,52 @@
+{
+  "phase": 3,
+  "titles": {
+    "spider-man-far-from-home": {
+      "titleSlug": "spider-man-far-from-home",
+      "title": "Spider-Man: Far From Home",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "2 Juli 2019",
+      "statusRiset": "parsial",
+      "summary": "Terkenal karena menyelipkan hampir semua nomor edisi debut komik penjahat Elementals di plat nomor kendaraan dan lambung perahu.",
+      "sources": [
+        {
+          "name": "NamuWiki — MCU Elementals Breakdown",
+          "url": "https://en.namu.wiki/w/%EC%97%98%EB%A6%AC%EB%A9%98%ED%83%88%EC%8A%A4(%EB%A7%88%EB%B8%94%20%EC%8B%9C%EB%84%A4%EB%A7%88%ED%8B%B1%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4)"
+        }
+      ],
+      "items": [
+        {
+          "id": "spider-man-far-from-home-01",
+          "titleSlug": "spider-man-far-from-home",
+          "kategori": "Angka, Kode & Plat Nomor",
+          "judulTemuan": "Plat '463', 'TASM 143', 'ASM 212' & 'ASM-28965'",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Empat kode kendaraan langsung merujuk komik debut Elementals: '463' = Amazing Spider-Man #4 (1963, Sandman), 'TASM 143' = Cyclone & ciuman pertama Peter/MJ, 'ASM 212' = Hydro-Man (lambung perahu Venesia), dan 'ASM-28965' = Amazing Spider-Man #28 (1965, Molten Man).",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [
+            "spider-man-no-way-home"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "NamuWiki — MCU Elementals Breakdown",
+              "url": "https://en.namu.wiki/w/%EC%97%98%EB%A6%AC%EB%A9%98%ED%83%88%EC%8A%A4(%EB%A7%88%EB%B8%94%20%EC%8B%9C%EB%84%A4%EB%A7%88%ED%8B%B1%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4)"
+            }
+          ],
+          "tags": [
+            "angka",
+            "kode",
+            "plat"
+          ]
+        }
+      ]
+    }
+  }
+}

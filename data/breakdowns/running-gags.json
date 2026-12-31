@@ -1,0 +1,66 @@
+[
+  {
+    "id": "stan-lee-tributes",
+    "judul": "Jejak & Tribut Stan Lee (1922–2018)",
+    "pola": "Cameo klasik Phase 1–3 berganti menjadi kode angka & plakat tribut di era Multiverse.",
+    "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+    "contoh": [
+      {
+        "slug": "wandavision",
+        "catatan": "Plat mobil WANDA 122822 (tanggal lahir 28 Des 1922)."
+      },
+      {
+        "slug": "the-fantastic-four-first-steps",
+        "catatan": "Kapal 'Excelsior', toko 'Stanley's', & kantor Timely Employee #1–2."
+      }
+    ]
+  },
+  {
+    "id": "comic-plates",
+    "judul": "Plat Nomor & Kode = Nomor Edisi Komik",
+    "pola": "Kendaraan, sel tahanan, dan alamat bangunan sering mengkodekan nomor edisi debut karakter di komik Marvel.",
+    "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+    "contoh": [
+      {
+        "slug": "spider-man-far-from-home",
+        "catatan": "Plat 463 (Sandman), TASM 143 (Cyclone), ASM 212 (Hydro-Man), ASM-28965 (Molten Man)."
+      },
+      {
+        "slug": "wandavision",
+        "catatan": "Plat A9X (X-Men #9), truk #354 (Avengers #354), kadar 10.3% (Avengers #103)."
+      },
+      {
+        "slug": "spider-man-no-way-home",
+        "catatan": "Alamat Sanctum Sanctorum 177A Bleecker Street."
+      }
+    ]
+  },
+  {
+    "id": "back-in-black-frame",
+    "judul": "Bingkai Musik 'Back in Black'",
+    "pola": "Lagu pembuka perjalanan Tony Stark dipakai ulang untuk menandai kemunculan varian Stark dari luar Battleworld.",
+    "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+    "contoh": [
+      {
+        "slug": "iron-man",
+        "catatan": "Opening konvoi Humvee di Afghanistan (2008)."
+      },
+      {
+        "slug": "avengers-doomsday",
+        "catatan": "Pendaratan kapsul kriogenik Stark Solutions Earth-1438 (2026)."
+      }
+    ]
+  },
+  {
+    "id": "jack-kirby-828",
+    "judul": "Tribut Jack 'King' Kirby",
+    "pola": "Angka 828 dan desain visual kosmik/retro menghormati sang legenda co-creator Marvel.",
+    "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+    "contoh": [
+      {
+        "slug": "the-fantastic-four-first-steps",
+        "catatan": "Kode Earth-828 (28 Agustus), toko 'King's', & kutipan penutup 8/28/17–2/6/94."
+      }
+    ]
+  }
+]

@@ -1,0 +1,291 @@
+{
+  "phase": 5,
+  "titles": {
+    "thunderbolts": {
+      "titleSlug": "thunderbolts",
+      "title": "Thunderbolts*",
+      "phase": 5,
+      "type": "Film",
+      "releaseDate": "2 Mei 2025",
+      "statusRiset": "lengkap",
+      "summary": "Film penutup era Phase 5 ini menjahit ulang sisa perang New York, masa lalu Red Room, serta debut organisasi O.X.E. dan Sentry/The Void.",
+      "sources": [
+        {
+          "name": "GamesRadar — Thunderbolts* Easter Eggs",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-easter-eggs-all-the-marvel-references-you-might-have-missed/"
+        }
+      ],
+      "items": [
+        {
+          "id": "thunderbolts-01",
+          "titleSlug": "thunderbolts",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Valentina Allegra de Fontaine & Organisasi O.X.E.",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Valentina (debut komik Strange Tales #159, 1967) memimpin O.X.E. yang mengembangkan Project Sentry. Nama O.X.E. berasal dari komik Ultimate Fallout #3 (2011) dan versi Earth-616 di Thunderbolts #1 (2023).",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [
+            "the-falcon-and-the-winter-soldier"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "GamesRadar — Thunderbolts* Easter Eggs",
+              "url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-easter-eggs-all-the-marvel-references-you-might-have-missed/"
+            }
+          ],
+          "tags": [
+            "referensi",
+            "komik"
+          ]
+        },
+        {
+          "id": "thunderbolts-02",
+          "titleSlug": "thunderbolts",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Debut Sentry / The Void (Miniseri 2000)",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Bob Reynolds diadaptasi dari miniseri The Sentry (2000) karya Paul Jenkins, Rick Veitch, dan Jae Lee—termasuk konsep bahwa The Void adalah sisi gelap dirinya sendiri.",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [
+            "avengers-doomsday"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "GamesRadar — Thunderbolts* Easter Eggs",
+              "url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-easter-eggs-all-the-marvel-references-you-might-have-missed/"
+            }
+          ],
+          "tags": [
+            "referensi",
+            "komik"
+          ]
+        },
+        {
+          "id": "thunderbolts-03",
+          "titleSlug": "thunderbolts",
+          "kategori": "Callback & Foreshadowing",
+          "judulTemuan": "Gala Battle of New York & 'President Hulk'",
+          "lokasiAdegan": "Babak 3",
+          "babak": "Babak 3",
+          "deskripsi": "Gala Valentina memajang peninggalan pertempuran The Avengers (2012) seperti tongkat Loki dan borgol Chitauri. Celetukannya soal 'monster merah raksasa' langsung merujuk insiden Thaddeus Ross di Captain America: Brave New World.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "captain-america-brave-new-world"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "GamesRadar — Thunderbolts* Easter Eggs",
+              "url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-easter-eggs-all-the-marvel-references-you-might-have-missed/"
+            }
+          ],
+          "tags": [
+            "callback",
+            "foreshadowing"
+          ]
+        },
+        {
+          "id": "thunderbolts-04",
+          "titleSlug": "thunderbolts",
+          "kategori": "Detail Visual & Latar",
+          "judulTemuan": "Nama Tim Sepak Bola & Asisten 'Mel' (Songbird?)",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Red Guardian meminjam nama tim dari klub sepak bola masa kecil Yelena: Westchester Big Valley Thunderbolts. Sementara nama depan asisten Valentina ('Mel') memicu spekulasi bahwa ia adalah Melissa Gold / Songbird meski belum dikonfirmasi film.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Interpretasi / Teori Breakdown",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "GamesRadar — Thunderbolts* Easter Eggs",
+              "url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-easter-eggs-all-the-marvel-references-you-might-have-missed/"
+            }
+          ],
+          "tags": [
+            "detail",
+            "visual",
+            "latar"
+          ]
+        }
+      ]
+    },
+    "captain-america-brave-new-world": {
+      "titleSlug": "captain-america-brave-new-world",
+      "title": "Captain America: Brave New World",
+      "phase": 5,
+      "type": "Film",
+      "releaseDate": "14 Februari 2025",
+      "statusRiset": "parsial",
+      "summary": "Berfungsi sebagai sekuel spiritual The Incredible Hulk (2008) setelah 17 tahun, menyelesaikan benang merah Samuel Sterns, Betty Ross, dan Thaddeus Ross.",
+      "sources": [
+        {
+          "name": "IGN — Brave New World Breakdown Notes",
+          "url": "https://www.ign.com/articles/captain-america-brave-new-world-wtf-questions-red-hulk-leader"
+        }
+      ],
+      "items": [
+        {
+          "id": "captain-america-brave-new-world-01",
+          "titleSlug": "captain-america-brave-new-world",
+          "kategori": "Callback & Foreshadowing",
+          "judulTemuan": "Payoff 17 Tahun The Incredible Hulk (2008)",
+          "lokasiAdegan": "Babak 3",
+          "babak": "Babak 3",
+          "deskripsi": "Menghadirkan kembali Samuel Sterns / The Leader (Tim Blake Nelson) dan Betty Ross (Liv Tyler) untuk pertama kalinya sejak 2008, serta melanjutkan obsesi Thaddeus Ross yang akhirnya berubah menjadi Red Hulk.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "the-incredible-hulk"
+          ],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "IGN — Brave New World Breakdown Notes",
+              "url": "https://www.ign.com/articles/captain-america-brave-new-world-wtf-questions-red-hulk-leader"
+            }
+          ],
+          "tags": [
+            "callback",
+            "foreshadowing"
+          ]
+        },
+        {
+          "id": "captain-america-brave-new-world-02",
+          "titleSlug": "captain-america-brave-new-world",
+          "kategori": "Callback & Foreshadowing",
+          "judulTemuan": "Peringatan Incursion Samuel Sterns di Post-Credit",
+          "lokasiAdegan": "Mid & Post-Credit",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "Sterns memperingatkan Sam Wilson soal ancaman 'dunia lain' yang akan bertabrakan—menyiapkan transisi langsung ke Avengers: Doomsday (2026).",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "avengers-doomsday"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "IGN — Brave New World Breakdown Notes",
+              "url": "https://www.ign.com/articles/captain-america-brave-new-world-wtf-questions-red-hulk-leader"
+            }
+          ],
+          "tags": [
+            "callback",
+            "foreshadowing"
+          ]
+        }
+      ]
+    },
+    "deadpool-and-wolverine": {
+      "titleSlug": "deadpool-and-wolverine",
+      "title": "Deadpool & Wolverine",
+      "phase": 5,
+      "type": "Film",
+      "releaseDate": "26 Juli 2024",
+      "statusRiset": "parsial",
+      "summary": "Surat cinta untuk era film Fox/Marvel sekaligus jembatan resmi X-Men dan Earth-10005 menuju Multiverse Saga.",
+      "sources": [
+        {
+          "name": "Den of Geek — Deadpool & Wolverine Breakdown",
+          "url": "https://www.denofgeek.com/movies/deadpool-wolverine-trailer-breakdown-cassandra-nova-lady-deathstrike-alioth-lfg/"
+        }
+      ],
+      "items": [
+        {
+          "id": "deadpool-and-wolverine-01",
+          "titleSlug": "deadpool-and-wolverine",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Markas Tengkorak Giant-Man (Old Man Logan)",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Markas Cassandra Nova di The Void berbentuk kerangka raksasa Giant-Man—referensi visual langsung dari alur komik Old Man Logan.",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Den of Geek — Deadpool & Wolverine Breakdown",
+              "url": "https://www.denofgeek.com/movies/deadpool-wolverine-trailer-breakdown-cassandra-nova-lady-deathstrike-alioth-lfg/"
+            }
+          ],
+          "tags": [
+            "referensi",
+            "komik"
+          ]
+        },
+        {
+          "id": "deadpool-and-wolverine-02",
+          "titleSlug": "deadpool-and-wolverine",
+          "kategori": "Detail Visual & Latar",
+          "judulTemuan": "Mobil Red Skull & CN Tower Toronto",
+          "lokasiAdegan": "Babak 2",
+          "babak": "Babak 2",
+          "deskripsi": "Di gurun The Void tampak kendaraan memanjang khas Red Skull dari Captain America: The First Avenger (2011). Sementara latar pesta ulang tahun Wade menampilkan siluet CN Tower di Toronto.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "captain-america-the-first-avenger"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Den of Geek — Deadpool & Wolverine Breakdown",
+              "url": "https://www.denofgeek.com/movies/deadpool-wolverine-trailer-breakdown-cassandra-nova-lady-deathstrike-alioth-lfg/"
+            }
+          ],
+          "tags": [
+            "detail",
+            "visual",
+            "latar"
+          ]
+        },
+        {
+          "id": "deadpool-and-wolverine-03",
+          "titleSlug": "deadpool-and-wolverine",
+          "kategori": "Callback & Foreshadowing",
+          "judulTemuan": "Anchor Being, Alioth & Helm Juggernaut",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Menggabungkan lore Loki (The Void & Alioth) dengan mitologi Fox X-Men: helm Juggernaut digunakan untuk meredam telepati Cassandra Nova, sementara konsep Anchor Being menjelaskan kerapuhan Earth-10005.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "loki-s1"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "Den of Geek — Deadpool & Wolverine Breakdown",
+              "url": "https://www.denofgeek.com/movies/deadpool-wolverine-trailer-breakdown-cassandra-nova-lady-deathstrike-alioth-lfg/"
+            }
+          ],
+          "tags": [
+            "callback",
+            "foreshadowing"
+          ]
+        }
+      ]
+    }
+  }
+}

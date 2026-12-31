@@ -1,0 +1,955 @@
+{
+  "version": "1.0.0",
+  "verifiedDate": "29 Desember 2026",
+  "totalTitles": 79,
+  "titlesWithBreakdown": 12,
+  "totalItems": 41,
+  "titles": [
+    {
+      "titleSlug": "iron-man",
+      "title": "Iron Man",
+      "phase": 1,
+      "type": "Film",
+      "releaseDate": "2 Mei 2008",
+      "statusRiset": "parsial",
+      "totalItems": 2,
+      "categoryCounts": {
+        "Callback & Foreshadowing": 1,
+        "Referensi Komik": 1
+      },
+      "sources": [
+        "Den of Geek — MCU Timeline Guide"
+      ]
+    },
+    {
+      "titleSlug": "the-incredible-hulk",
+      "title": "The Incredible Hulk",
+      "phase": 1,
+      "type": "Film",
+      "releaseDate": "13 Juni 2008",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "iron-man-2",
+      "title": "Iron Man 2",
+      "phase": 1,
+      "type": "Film",
+      "releaseDate": "7 Mei 2010",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "thor",
+      "title": "Thor",
+      "phase": 1,
+      "type": "Film",
+      "releaseDate": "6 Mei 2011",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "captain-america-the-first-avenger",
+      "title": "Captain America: The First Avenger",
+      "phase": 1,
+      "type": "Film",
+      "releaseDate": "22 Juli 2011",
+      "statusRiset": "parsial",
+      "totalItems": 1,
+      "categoryCounts": {
+        "Referensi Komik": 1
+      },
+      "sources": [
+        "Den of Geek — MCU Timeline Guide"
+      ]
+    },
+    {
+      "titleSlug": "the-consultant",
+      "title": "Marvel One-Shot: The Consultant",
+      "phase": 1,
+      "type": "One-Shot",
+      "releaseDate": "13 September 2011",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "a-funny-thing-happened-on-the-way-to-thors-hammer",
+      "title": "Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer",
+      "phase": 1,
+      "type": "One-Shot",
+      "releaseDate": "25 Oktober 2011",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "the-avengers",
+      "title": "The Avengers",
+      "phase": 1,
+      "type": "Film",
+      "releaseDate": "4 Mei 2012",
+      "statusRiset": "parsial",
+      "totalItems": 2,
+      "categoryCounts": {
+        "Callback & Foreshadowing": 1,
+        "Referensi Komik": 1
+      },
+      "sources": [
+        "Den of Geek — MCU Timeline Guide"
+      ]
+    },
+    {
+      "titleSlug": "item-47",
+      "title": "Marvel One-Shot: Item 47",
+      "phase": 1,
+      "type": "One-Shot",
+      "releaseDate": "25 September 2012",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "iron-man-3",
+      "title": "Iron Man 3",
+      "phase": 2,
+      "type": "Film",
+      "releaseDate": "3 Mei 2013",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "agent-carter-one-shot",
+      "title": "Marvel One-Shot: Agent Carter",
+      "phase": 2,
+      "type": "One-Shot",
+      "releaseDate": "24 September 2013",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "thor-the-dark-world",
+      "title": "Thor: The Dark World",
+      "phase": 2,
+      "type": "Film",
+      "releaseDate": "8 November 2013",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "all-hail-the-king",
+      "title": "Marvel One-Shot: All Hail the King",
+      "phase": 2,
+      "type": "One-Shot",
+      "releaseDate": "4 Februari 2014",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "captain-america-the-winter-soldier",
+      "title": "Captain America: The Winter Soldier",
+      "phase": 2,
+      "type": "Film",
+      "releaseDate": "4 April 2014",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "guardians-of-the-galaxy",
+      "title": "Guardians of the Galaxy",
+      "phase": 2,
+      "type": "Film",
+      "releaseDate": "1 Agustus 2014",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "avengers-age-of-ultron",
+      "title": "Avengers: Age of Ultron",
+      "phase": 2,
+      "type": "Film",
+      "releaseDate": "1 Mei 2015",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "ant-man",
+      "title": "Ant-Man",
+      "phase": 2,
+      "type": "Film",
+      "releaseDate": "17 Juli 2015",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "captain-america-civil-war",
+      "title": "Captain America: Civil War",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "6 Mei 2016",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "doctor-strange",
+      "title": "Doctor Strange",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "4 November 2016",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "guardians-of-the-galaxy-vol-2",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "5 Mei 2017",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "spider-man-homecoming",
+      "title": "Spider-Man: Homecoming",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "7 Juli 2017",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "thor-ragnarok",
+      "title": "Thor: Ragnarok",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "3 November 2017",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "black-panther",
+      "title": "Black Panther",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "16 Februari 2018",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "avengers-infinity-war",
+      "title": "Avengers: Infinity War",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "27 April 2018",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "ant-man-and-the-wasp",
+      "title": "Ant-Man and the Wasp",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "6 Juli 2018",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "captain-marvel",
+      "title": "Captain Marvel",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "8 Maret 2019",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "avengers-endgame",
+      "title": "Avengers: Endgame",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "26 April 2019",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "spider-man-far-from-home",
+      "title": "Spider-Man: Far From Home",
+      "phase": 3,
+      "type": "Film",
+      "releaseDate": "2 Juli 2019",
+      "statusRiset": "parsial",
+      "totalItems": 1,
+      "categoryCounts": {
+        "Angka, Kode & Plat Nomor": 1
+      },
+      "sources": [
+        "NamuWiki — MCU Elementals Breakdown"
+      ]
+    },
+    {
+      "titleSlug": "wandavision",
+      "title": "WandaVision",
+      "phase": 4,
+      "type": "Serial Live-Action",
+      "releaseDate": "15 Jan – 5 Mar 2021",
+      "statusRiset": "lengkap",
+      "totalItems": 4,
+      "categoryCounts": {
+        "Angka, Kode & Plat Nomor": 2,
+        "Referensi Komik": 1,
+        "Callback & Foreshadowing": 1
+      },
+      "sources": [
+        "Nerdist — Breaking Down All WandaVision's Easter Eggs",
+        "With Ashley & Co — Episode 7 Breakdown"
+      ]
+    },
+    {
+      "titleSlug": "the-falcon-and-the-winter-soldier",
+      "title": "The Falcon and the Winter Soldier",
+      "phase": 4,
+      "type": "Serial Live-Action",
+      "releaseDate": "19 Mar – 23 Apr 2021",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "loki-s1",
+      "title": "Loki (Season 1)",
+      "phase": 4,
+      "type": "Serial Live-Action",
+      "releaseDate": "9 Jun – 14 Jul 2021",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "black-widow",
+      "title": "Black Widow",
+      "phase": 4,
+      "type": "Film",
+      "releaseDate": "9 Juli 2021",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "what-if-s1",
+      "title": "What If...? (Season 1)",
+      "phase": 4,
+      "type": "Animasi",
+      "releaseDate": "11 Agu – 6 Okt 2021",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "shang-chi",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "phase": 4,
+      "type": "Film",
+      "releaseDate": "3 September 2021",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "eternals",
+      "title": "Eternals",
+      "phase": 4,
+      "type": "Film",
+      "releaseDate": "5 November 2021",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "hawkeye",
+      "title": "Hawkeye",
+      "phase": 4,
+      "type": "Serial Live-Action",
+      "releaseDate": "24 Nov – 22 Des 2021",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "spider-man-no-way-home",
+      "title": "Spider-Man: No Way Home",
+      "phase": 4,
+      "type": "Film",
+      "releaseDate": "17 Desember 2021",
+      "statusRiset": "lengkap",
+      "totalItems": 5,
+      "categoryCounts": {
+        "Angka, Kode & Plat Nomor": 1,
+        "Isyarat Audio & Dialog": 1,
+        "Referensi Komik": 1,
+        "Callback & Foreshadowing": 1,
+        "Detail Visual & Latar": 1
+      },
+      "sources": [
+        "Den of Geek — No Way Home Easter Eggs"
+      ]
+    },
+    {
+      "titleSlug": "moon-knight",
+      "title": "Moon Knight",
+      "phase": 4,
+      "type": "Serial Live-Action",
+      "releaseDate": "30 Mar – 4 Mei 2022",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "doctor-strange-in-the-multiverse-of-madness",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "phase": 4,
+      "type": "Film",
+      "releaseDate": "6 Mei 2022",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "ms-marvel",
+      "title": "Ms. Marvel",
+      "phase": 4,
+      "type": "Serial Live-Action",
+      "releaseDate": "8 Jun – 13 Jul 2022",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "thor-love-and-thunder",
+      "title": "Thor: Love and Thunder",
+      "phase": 4,
+      "type": "Film",
+      "releaseDate": "8 Juli 2022",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "i-am-groot",
+      "title": "I Am Groot (Season 1 & 2)",
+      "phase": 4,
+      "type": "Animasi",
+      "releaseDate": "10 Agu 2022 & 6 Sep 2023",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "she-hulk",
+      "title": "She-Hulk: Attorney at Law",
+      "phase": 4,
+      "type": "Serial Live-Action",
+      "releaseDate": "18 Agu – 13 Okt 2022",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "werewolf-by-night",
+      "title": "Werewolf by Night",
+      "phase": 4,
+      "type": "Special Presentation",
+      "releaseDate": "7 Oktober 2022",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "black-panther-wakanda-forever",
+      "title": "Black Panther: Wakanda Forever",
+      "phase": 4,
+      "type": "Film",
+      "releaseDate": "11 November 2022",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "guardians-holiday-special",
+      "title": "The Guardians of the Galaxy Holiday Special",
+      "phase": 4,
+      "type": "Special Presentation",
+      "releaseDate": "25 November 2022",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "ant-man-and-the-wasp-quantumania",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "phase": 5,
+      "type": "Film",
+      "releaseDate": "17 Februari 2023",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "guardians-of-the-galaxy-vol-3",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "phase": 5,
+      "type": "Film",
+      "releaseDate": "5 Mei 2023",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "secret-invasion",
+      "title": "Secret Invasion",
+      "phase": 5,
+      "type": "Serial Live-Action",
+      "releaseDate": "21 Jun – 26 Jul 2023",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "loki-s2",
+      "title": "Loki (Season 2)",
+      "phase": 5,
+      "type": "Serial Live-Action",
+      "releaseDate": "5 Okt – 9 Nov 2023",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "the-marvels",
+      "title": "The Marvels",
+      "phase": 5,
+      "type": "Film",
+      "releaseDate": "10 November 2023",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "what-if-s2-s3",
+      "title": "What If...? (Season 2 & Season 3)",
+      "phase": 5,
+      "type": "Animasi",
+      "releaseDate": "22 Des 2023 – 29 Des 2024",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "echo",
+      "title": "Echo",
+      "phase": 5,
+      "type": "Serial Live-Action",
+      "releaseDate": "9 Januari 2024",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "deadpool-and-wolverine",
+      "title": "Deadpool & Wolverine",
+      "phase": 5,
+      "type": "Film",
+      "releaseDate": "26 Juli 2024",
+      "statusRiset": "parsial",
+      "totalItems": 3,
+      "categoryCounts": {
+        "Referensi Komik": 1,
+        "Detail Visual & Latar": 1,
+        "Callback & Foreshadowing": 1
+      },
+      "sources": [
+        "Den of Geek — Deadpool & Wolverine Breakdown"
+      ]
+    },
+    {
+      "titleSlug": "agatha-all-along",
+      "title": "Agatha All Along",
+      "phase": 5,
+      "type": "Serial Live-Action",
+      "releaseDate": "18 Sep – 30 Okt 2024",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "your-friendly-neighborhood-spider-man-s1",
+      "title": "Your Friendly Neighborhood Spider-Man (Season 1)",
+      "phase": 5,
+      "type": "Animasi",
+      "releaseDate": "29 Jan – 19 Feb 2025",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "captain-america-brave-new-world",
+      "title": "Captain America: Brave New World",
+      "phase": 5,
+      "type": "Film",
+      "releaseDate": "14 Februari 2025",
+      "statusRiset": "parsial",
+      "totalItems": 2,
+      "categoryCounts": {
+        "Callback & Foreshadowing": 2
+      },
+      "sources": [
+        "IGN — Brave New World Breakdown Notes"
+      ]
+    },
+    {
+      "titleSlug": "daredevil-born-again-s1",
+      "title": "Daredevil: Born Again (Season 1)",
+      "phase": 5,
+      "type": "Serial Live-Action",
+      "releaseDate": "4 Mar – 15 Apr 2025",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "thunderbolts",
+      "title": "Thunderbolts*",
+      "phase": 5,
+      "type": "Film",
+      "releaseDate": "2 Mei 2025",
+      "statusRiset": "lengkap",
+      "totalItems": 4,
+      "categoryCounts": {
+        "Referensi Komik": 2,
+        "Callback & Foreshadowing": 1,
+        "Detail Visual & Latar": 1
+      },
+      "sources": [
+        "GamesRadar — Thunderbolts* Easter Eggs"
+      ]
+    },
+    {
+      "titleSlug": "ironheart",
+      "title": "Ironheart",
+      "phase": 5,
+      "type": "Serial Live-Action",
+      "releaseDate": "24 Jun – 1 Jul 2025",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "the-fantastic-four-first-steps",
+      "title": "The Fantastic Four: First Steps",
+      "phase": 6,
+      "type": "Film",
+      "releaseDate": "25 Juli 2025",
+      "statusRiset": "lengkap",
+      "totalItems": 6,
+      "categoryCounts": {
+        "Angka, Kode & Plat Nomor": 1,
+        "Detail Visual & Latar": 1,
+        "Cameo & Tribut": 2,
+        "Referensi Komik": 1,
+        "Isyarat Audio & Dialog": 1
+      },
+      "sources": [
+        "IGN — Every Marvel Easter Egg We Caught"
+      ]
+    },
+    {
+      "titleSlug": "eyes-of-wakanda",
+      "title": "Eyes of Wakanda",
+      "phase": 6,
+      "type": "Animasi",
+      "releaseDate": "1 Agustus 2025",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "marvel-zombies",
+      "title": "Marvel Zombies (Season 1)",
+      "phase": 6,
+      "type": "Animasi",
+      "releaseDate": "24 September 2025",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "wonder-man",
+      "title": "Wonder Man",
+      "phase": 6,
+      "type": "Serial Live-Action",
+      "releaseDate": "27 Januari 2026",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "daredevil-born-again-s2",
+      "title": "Daredevil: Born Again (Season 2)",
+      "phase": 6,
+      "type": "Serial Live-Action",
+      "releaseDate": "24 Mar – 5 Mei 2026",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "the-punisher-one-last-kill",
+      "title": "The Punisher: One Last Kill",
+      "phase": 6,
+      "type": "Special Presentation",
+      "releaseDate": "12 Mei 2026",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "spider-man-brand-new-day",
+      "title": "Spider-Man: Brand New Day",
+      "phase": 6,
+      "type": "Film",
+      "releaseDate": "31 Juli 2026 (29 Jul di Indonesia)",
+      "statusRiset": "lengkap",
+      "totalItems": 6,
+      "categoryCounts": {
+        "Referensi Komik": 2,
+        "Callback & Foreshadowing": 1,
+        "Isyarat Audio & Dialog": 1,
+        "Detail Visual & Latar": 2
+      },
+      "sources": [
+        "GamesRadar — Brand New Day Easter Eggs",
+        "Heavy Spoilers (YouTube Breakdown)",
+        "Spider-Man Blog — Hidden References"
+      ]
+    },
+    {
+      "titleSlug": "visionquest",
+      "title": "VisionQuest",
+      "phase": 6,
+      "type": "Serial Live-Action",
+      "releaseDate": "13 Okt – 10 Nov 2026",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "phase": 6,
+      "type": "Film",
+      "releaseDate": "18 Des 2026 (16 Des di Indonesia)",
+      "statusRiset": "lengkap",
+      "totalItems": 5,
+      "categoryCounts": {
+        "Detail Visual & Latar": 1,
+        "Referensi Komik": 1,
+        "Callback & Foreshadowing": 1,
+        "Isyarat Audio & Dialog": 1,
+        "Cameo & Tribut": 1
+      },
+      "sources": [
+        "ScreenCrush (YouTube Breakdown)",
+        "New Rockstars (YouTube Breakdown)",
+        "The Sacred Timeline — Battleworld Guide",
+        "The Sacred Timeline — Missing Characters"
+      ]
+    },
+    {
+      "titleSlug": "your-friendly-neighborhood-spider-man-s2",
+      "title": "Your Friendly Neighborhood Spider-Man (Season 2)",
+      "phase": 6,
+      "type": "Animasi",
+      "releaseDate": "13 Januari 2027",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "daredevil-born-again-s3",
+      "title": "Daredevil: Born Again (Season 3)",
+      "phase": 6,
+      "type": "Serial Live-Action",
+      "releaseDate": "Maret 2027",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "marvel-zombies-winter-soldier",
+      "title": "Marvel Zombies: The Winter Soldier",
+      "phase": 6,
+      "type": "Animasi",
+      "releaseDate": "Oktober 2027",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "avengers-secret-wars",
+      "title": "Avengers: Secret Wars",
+      "phase": 6,
+      "type": "Film",
+      "releaseDate": "17 Desember 2027",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "the-x-men-2028",
+      "title": "The X-Men",
+      "phase": 7,
+      "type": "Film",
+      "releaseDate": "5 Mei 2028",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "black-panther-3",
+      "title": "Black Panther III",
+      "phase": 7,
+      "type": "Film",
+      "releaseDate": "15 Desember 2028",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "ghost-rider-2028",
+      "title": "Ghost Rider",
+      "phase": 7,
+      "type": "Film",
+      "releaseDate": "2028 (TBA)",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "armor-wars",
+      "title": "Armor Wars",
+      "phase": 7,
+      "type": "Film",
+      "releaseDate": "TBA",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "blade",
+      "title": "Blade",
+      "phase": 7,
+      "type": "Film",
+      "releaseDate": "TBA",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    },
+    {
+      "titleSlug": "shang-chi-2",
+      "title": "Untitled Shang-Chi Sequel",
+      "phase": 7,
+      "type": "Film",
+      "releaseDate": "TBA",
+      "statusRiset": "terbatas",
+      "totalItems": 0,
+      "categoryCounts": {},
+      "sources": []
+    }
+  ]
+}

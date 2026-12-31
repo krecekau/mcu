@@ -1,0 +1,202 @@
+{
+  "phase": 1,
+  "titles": {
+    "iron-man": {
+      "titleSlug": "iron-man",
+      "title": "Iron Man",
+      "phase": 1,
+      "type": "Film",
+      "releaseDate": "2 Mei 2008",
+      "statusRiset": "parsial",
+      "summary": "Titik awal tradisi stinger MCU serta fondasi organisasi Ten Rings dan Avengers Initiative.",
+      "sources": [
+        {
+          "name": "Den of Geek — MCU Timeline Guide",
+          "url": "https://www.denofgeek.com/movies/marvel-movies-watch-order-mcu-timeline/"
+        }
+      ],
+      "items": [
+        {
+          "id": "iron-man-01",
+          "titleSlug": "iron-man",
+          "kategori": "Callback & Foreshadowing",
+          "judulTemuan": "Tradisi Pertama Post-Credit MCU ('Bigger Universe')",
+          "lokasiAdegan": "Mid & Post-Credit",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "Kemunculan Nick Fury di ruang tamu Tony Stark memulai tradisi adegan kredit yang mengikat seluruh film MCU menjadi satu semesta bersama.",
+          "keterkaitanKomik": null,
+          "referensiJudulLain": [
+            "the-avengers"
+          ],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Den of Geek — MCU Timeline Guide",
+              "url": "https://www.denofgeek.com/movies/marvel-movies-watch-order-mcu-timeline/"
+            }
+          ],
+          "tags": [
+            "callback",
+            "foreshadowing"
+          ]
+        },
+        {
+          "id": "iron-man-02",
+          "titleSlug": "iron-man",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Faksi Ten Rings & Christine Everhart",
+          "lokasiAdegan": "Babak 1",
+          "babak": "Babak 1",
+          "deskripsi": "Kelompok penculik Tony Stark menanamkan benih Ten Rings yang baru terbayar penuh di Shang-Chi (2021). Reporter Christine Everhart kemudian menjadi pembawa berita di kampanye viral WHIH Newsfront.",
+          "keterkaitanKomik": {
+            "seri": "Lihat detail deskripsi",
+            "issue": "-",
+            "tahun": null
+          },
+          "referensiJudulLain": [
+            "shang-chi"
+          ],
+          "statusVerifikasi": "Temuan Breakdown Terverifikasi",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Den of Geek — MCU Timeline Guide",
+              "url": "https://www.denofgeek.com/movies/marvel-movies-watch-order-mcu-timeline/"
+            }
+          ],
+          "tags": [
+            "referensi",
+            "komik"
+          ]
+        }
+      ]
+    },
+    "the-avengers": {
+      "titleSlug": "the-avengers",
+      "title": "The Avengers",
+      "phase": 1,
+      "type": "Film",
+      "releaseDate": "4 Mei 2012",
+      "statusRiset": "parsial",
+      "summary": "Titik temu pertama 6 pahlawan MCU dengan banyak benih menuju Phase 2–3 dan Thanos.",
+      "sources": [
+        {
+          "name": "Den of Geek — MCU Timeline Guide",
+          "url": "https://www.denofgeek.com/movies/marvel-movies-watch-order-mcu-timeline/"
+        }
+      ],
+      "items": [
+        {
+          "id": "the-avengers-01",
+          "titleSlug": "the-avengers",
+          "kategori": "Callback & Foreshadowing",
+          "judulTemuan": "Tesseract & Scepter Sebagai Infinity Stones",
+          "lokasiAdegan": "Sepanjang film / Babak 1–3",
+          "babak": "Babak 1",
+          "deskripsi": "Dua artefak utama film ini kemudian dikonfirmasi sebagai Space Stone dan Mind Stone yang menjadi tulang punggung seluruh Infinity Saga.",
+          "keterkaitanKomik": {
+            "seri": "The Infinity Gauntlet",
+            "issue": "#1–#6",
+            "tahun": 1991
+          },
+          "referensiJudulLain": [
+            "captain-america-the-first-avenger",
+            "avengers-age-of-ultron",
+            "avengers-infinity-war"
+          ],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "Den of Geek",
+              "url": "https://www.denofgeek.com/movies/marvel-movies-watch-order-mcu-timeline/"
+            }
+          ],
+          "tags": [
+            "infinity-stones",
+            "tesseract",
+            "scepter"
+          ]
+        },
+        {
+          "id": "the-avengers-02",
+          "titleSlug": "the-avengers",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Senyum Pertama Thanos ('To Court Death')",
+          "lokasiAdegan": "Mid-Credit Scene",
+          "babak": "Mid & Post-Credit",
+          "deskripsi": "The Other memperingatkan bahwa menantang Bumi berarti 'mencari kematian' (courting death)—referensi langsung ke obsesi komik Thanos terhadap Lady Death.",
+          "keterkaitanKomik": {
+            "seri": "The Infinity Gauntlet",
+            "issue": "#1",
+            "tahun": 1991
+          },
+          "referensiJudulLain": [
+            "avengers-infinity-war"
+          ],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": true,
+          "sumber": [
+            {
+              "name": "Den of Geek",
+              "url": "https://www.denofgeek.com/movies/marvel-movies-watch-order-mcu-timeline/"
+            }
+          ],
+          "tags": [
+            "thanos",
+            "post-credit",
+            "infinity-saga"
+          ]
+        }
+      ]
+    },
+    "captain-america-the-first-avenger": {
+      "titleSlug": "captain-america-the-first-avenger",
+      "title": "Captain America: The First Avenger",
+      "phase": 1,
+      "type": "Film",
+      "releaseDate": "22 Juli 2011",
+      "statusRiset": "parsial",
+      "summary": "Fondasi era Perang Dunia II MCU yang menanamkan lore Howard Stark, HYDRA, dan Tesseract.",
+      "sources": [
+        {
+          "name": "Den of Geek — MCU Timeline Guide",
+          "url": "https://www.denofgeek.com/movies/marvel-movies-watch-order-mcu-timeline/"
+        }
+      ],
+      "items": [
+        {
+          "id": "captain-america-the-first-avenger-01",
+          "titleSlug": "captain-america-the-first-avenger",
+          "kategori": "Referensi Komik",
+          "judulTemuan": "Kostum Klasik Captain America & Perisai Segitiga",
+          "lokasiAdegan": "Montase USO Tour",
+          "babak": "Babak 1",
+          "deskripsi": "Saat tur propaganda USO, Steve Rogers mengenakan kostum biru-merah terang dengan perisai segitiga klasik—tribut langsung pada sampul Captain America Comics #1 (1941).",
+          "keterkaitanKomik": {
+            "seri": "Captain America Comics",
+            "issue": "#1",
+            "tahun": 1941
+          },
+          "referensiJudulLain": [
+            "the-avengers"
+          ],
+          "statusVerifikasi": "Terkonfirmasi Resmi / Kreator",
+          "isSpoiler": false,
+          "sumber": [
+            {
+              "name": "Den of Geek",
+              "url": "https://www.denofgeek.com/movies/marvel-movies-watch-order-mcu-timeline/"
+            }
+          ],
+          "tags": [
+            "kostum",
+            "captain-america",
+            "tribut"
+          ]
+        }
+      ]
+    }
+  }
+}
