@@ -6603,7 +6603,7 @@ const MCU_COMMUNITY = (() => {
               ${p.isSpoiler ? ctx.spoilerWrap(inner) : inner}
               ${p.sourceUrl ? `<div style="font-size:11.5px;margin-bottom:8px"><a class="xref" href="${esc(p.sourceUrl)}" target="_blank" rel="noopener noreferrer">Sumber eksternal ↗</a></div>` : ""}
               <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:8px">
-                <button type="button" class="btn btn-sm" data-cm-up="${esc(p.id)}">▲ Upvote (${Number(p.upvotes || 0)})</button>
+                <button type="button" class="btn btn-sm ${canPost && Array.isArray(p.upvotedBy) && p.upvotedBy.includes(String(st.user.email || '').toLowerCase()) ? 'btn-primary' : ''}" data-cm-up="${esc(p.id)}">${canPost && Array.isArray(p.upvotedBy) && p.upvotedBy.includes(String(st.user.email || '').toLowerCase()) ? '▲ Sudah Upvote' : '▲ Upvote'} (${Number(p.upvotes || 0)})</button>
                 <button type="button" class="btn btn-sm" data-cm-toggle="${esc(p.id)}">💬 Komentar (${(p.comments || []).length})</button>
               </div>
               ${isOpen ? `
@@ -6649,12 +6649,64 @@ const MCU_COMMUNITY = (() => {
     });
 
     document.querySelectorAll("[data-cm-up]").forEach(btn => btn.addEventListener("click", async () => {
+      if (!st.user || !st.user.verified) {
+        ctx.toast("Masuk atau daftar akun dulu untuk upvote!");
+        openLoginModal(ctx);
+        return;
+      }
+      if (btn.disabled) return;
+      btn.disabled = true;
       const id = btn.dataset.cmUp;
-      const list = seedLocalPosts();
-      const p = list.find(x => x.id === id);
-      if (p) { p.upvotes = Number(p.upvotes || 0) + 1; saveJSON(LS_POSTS, list); }
-      if (st.gasUrl && st.user) await apiPost({ action: "toggle_upvote", postId: id, email: st.user.email });
-      ctx.render(false);
+      const email = String(st.user.email || "").trim().toLowerCase();
+      try {
+        const list = seedLocalPosts();
+        const p = list.find(x => x.id === id);
+        if (st.gasUrl) {
+          const res = await apiPost({ action: "toggle_upvote", postId: id, email });
+          if (res && res.ok) {
+            if (p) {
+              p.upvotes = Number(res.upvotes || 0);
+              const vb = Array.isArray(p.upvotedBy) ? p.upvotedBy.slice() : [];
+              const i = vb.indexOf(email);
+              if (res.upvoted && i < 0) vb.push(email);
+              if (!res.upvoted && i >= 0) vb.splice(i, 1);
+              p.upvotedBy = vb;
+              saveJSON(LS_POSTS, list);
+            }
+            if (Array.isArray(st.forumRemote)) {
+              const rp = st.forumRemote.find(x => x.id === id);
+              if (rp) {
+                rp.upvotes = Number(res.upvotes || 0);
+                const vb = Array.isArray(rp.upvotedBy) ? rp.upvotedBy.slice() : [];
+                const i = vb.indexOf(email);
+                if (res.upvoted && i < 0) vb.push(email);
+                if (!res.upvoted && i >= 0) vb.splice(i, 1);
+                rp.upvotedBy = vb;
+              }
+            }
+            ctx.toast(res.upvoted ? "Upvote ditambahkan" : "Upvote dibatalkan");
+          } else {
+            ctx.toast((res && res.error) || "Gagal memperbarui upvote");
+          }
+        } else if (p) {
+          const vb = Array.isArray(p.upvotedBy) ? p.upvotedBy.slice() : [];
+          const i = vb.indexOf(email);
+          if (i >= 0) {
+            vb.splice(i, 1);
+            p.upvotes = Math.max(0, Number(p.upvotes || 0) - 1);
+            ctx.toast("Upvote dibatalkan");
+          } else {
+            vb.push(email);
+            p.upvotes = Number(p.upvotes || 0) + 1;
+            ctx.toast("Upvote ditambahkan");
+          }
+          p.upvotedBy = vb;
+          saveJSON(LS_POSTS, list);
+        }
+      } finally {
+        btn.disabled = false;
+        ctx.render(false);
+      }
     }));
 
     document.querySelectorAll("[data-cm-toggle]").forEach(btn => btn.addEventListener("click", () => {

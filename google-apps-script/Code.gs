@@ -318,16 +318,28 @@ function handleGetPosts(ss) {
 }
 
 function handleToggleUpvote(ss, b) {
+  const email = String(b.email || "").trim().toLowerCase();
+  if (!email || !email.includes("@")) return { ok: false, error: "Harus masuk akun untuk upvote" };
+  const shU = ensureSheet(ss, SHEET_NAMES.users, []);
+  const userRow = readRows(shU).find(u => String(u.email || "").trim().toLowerCase() === email);
+  if (!userRow || !userRow.verified) return { ok: false, error: "Akun harus terverifikasi untuk upvote" };
+
   const sh = ensureSheet(ss, SHEET_NAMES.posts, []);
   const row = readRows(sh).find(p => p.id === b.postId);
   if (!row) return { ok: false, error: "Post tidak ditemukan" };
-  const email = String(b.email || "").toLowerCase();
-  const voters = String(row.upvotedBy || "").split(",").filter(Boolean);
+  const voters = String(row.upvotedBy || "").split(",").map(s => s.trim().toLowerCase()).filter(Boolean);
   const idx = voters.indexOf(email);
-  if (idx >= 0) voters.splice(idx, 1); else voters.push(email);
+  let upvoted = false;
+  if (idx >= 0) {
+    voters.splice(idx, 1);
+    upvoted = false;
+  } else {
+    voters.push(email);
+    upvoted = true;
+  }
   sh.getRange(row._row, 11).setValue(voters.length);
   sh.getRange(row._row, 12).setValue(voters.join(","));
-  return { ok: true, upvotes: voters.length };
+  return { ok: true, upvotes: voters.length, upvoted };
 }
 
 function handleAddComment(ss, b) {
